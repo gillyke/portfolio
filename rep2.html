@@ -1,0 +1,322 @@
+import React from 'react';
+import { Mail, FileText, Globe, Twitter, Linkedin, Calendar, Award, BookOpen, User } from 'lucide-react';
+
+const App = () => {
+  const writingSamples = [
+    {
+      id: 1,
+      title: "The Future of Remote Work: Trends to Watch in 2026",
+      category: "Business & Technology",
+      date: "December 2025",
+      excerpt: "An in-depth analysis of how remote work is evolving beyond the pandemic era, with insights into hybrid models, digital nomadism, and workplace culture transformation.",
+      wordCount: 1250
+    },
+    {
+      id: 2,
+      title: "Sustainable Living on a Budget: Practical Tips for Eco-Conscious Consumers",
+      category: "Lifestyle & Sustainability",
+      date: "November 2025",
+      excerpt: "Discover affordable ways to reduce your environmental footprint without sacrificing quality of life, from zero-waste shopping to energy-efficient home hacks.",
+      wordCount: 980
+    },
+    {
+      id: 3,
+      title: "Mental Health in the Digital Age: Finding Balance in a Hyperconnected World",
+      category: "Health & Wellness",
+      date: "October 2025",
+      excerpt: "Exploring the psychological impact of constant connectivity and providing evidence-based strategies for maintaining mental well-being in our screen-dominated lives.",
+      wordCount: 1420
+    },
+    {
+      id: 4,
+      title: "The Rise of AI-Powered Content Creation: Opportunities and Ethical Considerations",
+      category: "Technology & Ethics",
+      date: "September 2025",
+      excerpt: "A balanced examination of how artificial intelligence is transforming content creation while addressing concerns about authenticity, creativity, and job displacement.",
+      wordCount: 1680
+    }
+  ];
+
+  const skills = [
+    "SEO-Optimized Content Writing",
+    "Blog Posts & Articles",
+    "Copywriting & Marketing Content",
+    "Research & Fact-Checking",
+    "Content Strategy & Planning",
+    "Editing & Proofreading",
+    "Technical Writing",
+    "Social Media Content"
+  ];
+
+  const testimonials = [
+    {
+      quote: "Sarah's writing consistently exceeds expectations. Her articles drive engagement and rank well in search engines.",
+      author: "Marketing Director, TechStart Inc."
+    },
+    {
+      quote: "Professional, reliable, and incredibly talented. She understands complex topics and makes them accessible to any audience.",
+      author: "Editor-in-Chief, GreenLiving Magazine"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
+      {/* Header */}
+      <header className="bg-white shadow-sm sticky top-0 z-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-between items-center py-6">
+            <div className="flex items-center space-x-3">
+              <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                <User className="w-6 h-6 text-white" />
+              </div>
+              <h1 className="text-2xl font-bold text-gray-900">Sarah Johnson</h1>
+            </div>
+            <nav className="hidden md:flex space-x-8">
+              <a href="#about" className="text-gray-600 hover:text-blue-600 transition-colors">About</a>
+              <a href="#portfolio" className="text-gray-600 hover:text-blue-600 transition-colors">Portfolio</a>
+              <a href="#skills" className="text-gray-600 hover:text-blue-600 transition-colors">Skills</a>
+              <a href="#contact" className="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="mb-8">
+            <div className="w-32 h-32 mx-auto bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mb-6">
+              <FileText className="w-16 h-16 text-white" />
+            </div>
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+              Compelling Content Writer
+            </h1>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+              Transforming ideas into engaging, SEO-friendly content that resonates with readers and drives results.
+            </p>
+          </div>
+          
+          <div className="flex flex-wrap justify-center gap-4 mt-8">
+            <div className="flex items-center space-x-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+              <Award className="w-5 h-5 text-blue-600" />
+              <span className="text-gray-700">5+ Years Experience</span>
+            </div>
+            <div className="flex items-center space-x-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+              <BookOpen className="w-5 h-5 text-blue-600" />
+              <span className="text-gray-700">500+ Articles Published</span>
+            </div>
+            <div className="flex items-center space-x-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+              <Globe className="w-5 h-5 text-blue-600" />
+              <span className="text-gray-700">Global Clients</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
+            <div className="w-20 h-1 bg-blue-600 mx-auto"></div>
+          </div>
+          
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                I'm a passionate content writer with over 5 years of experience creating compelling, well-researched content across diverse industries including technology, health, sustainability, and business.
+              </p>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                My approach combines thorough research with engaging storytelling to create content that not only informs but also inspires action. I specialize in SEO-optimized articles that rank well in search engines while maintaining readability and authenticity.
+              </p>
+              <p className="text-gray-600 leading-relaxed">
+                When I'm not writing, you'll find me exploring new coffee shops, hiking in nature, or diving into the latest books on psychology and innovation.
+              </p>
+            </div>
+            
+            <div className="bg-gray-50 p-8 rounded-xl">
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">What I Offer:</h3>
+              <ul className="space-y-3">
+                <li className="flex items-start space-x-3">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></div>
+                  <span className="text-gray-700">High-quality, original content tailored to your audience</span>
+                </li>
+                <li className="flex items-start space-x-3">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></div>
+                  <span className="text-gray-700">Meeting deadlines consistently with reliable communication</span>
+                </li>
+                <li className="flex items-start space-x-3">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></div>
+                  <span className="text-gray-700">Adapting tone and style to match your brand voice</span>
+                </li>
+                <li className="flex items-start space-x-3">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></div>
+                  <span className="text-gray-700">Comprehensive research and fact-checking</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Portfolio Section */}
+      <section id="portfolio" className="py-16 bg-gray-50">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Writing Portfolio</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">A selection of my recent work showcasing versatility across different topics and formats.</p>
+            <div className="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+          </div>
+          
+          <div className="grid md:grid-cols-2 gap-8">
+            {writingSamples.map((sample) => (
+              <div key={sample.id} className="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">
+                    {sample.category}
+                  </span>
+                  <div className="flex items-center text-gray-500 text-sm">
+                    <Calendar className="w-4 h-4 mr-1" />
+                    {sample.date}
+                  </div>
+                </div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">{sample.title}</h3>
+                <p className="text-gray-600 mb-4">{sample.excerpt}</p>
+                <div className="flex items-center justify-between">
+                  <span className="text-sm text-gray-500">{sample.wordCount} words</span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+                    Read Sample
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Skills Section */}
+      <section id="skills" className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Skills & Expertise</h2>
+            <div className="w-20 h-1 bg-blue-600 mx-auto"></div>
+          </div>
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {skills.map((skill, index) => (
+              <div key={index} className="bg-gray-50 p-4 rounded-lg text-center hover:bg-blue-50 transition-colors">
+                <p className="text-gray-700">{skill}</p>
+              </div>
+            ))}
+          </div>
+          
+          <div className="mt-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl p-8 text-white">
+            <div className="text-center">
+              <h3 className="text-2xl font-bold mb-4">Why Choose Me?</h3>
+              <p className="text-blue-100 max-w-3xl mx-auto">
+                I don't just write words—I craft experiences that engage readers, build trust, and achieve your business goals. 
+                Every piece is meticulously researched, optimized for search engines, and written with your target audience in mind.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Client Testimonials</h2>
+            <div className="w-20 h-1 bg-blue-600 mx-auto"></div>
+          </div>
+          
+          <div className="space-y-8">
+            {testimonials.map((testimonial, index) => (
+              <div key={index} className="bg-white p-8 rounded-xl shadow-sm">
+                <div className="flex items-center mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+                </div>
+                <p className="text-gray-700 italic mb-4">"{testimonial.quote}"</p>
+                <p className="text-gray-600 font-medium">— {testimonial.author}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Let's Work Together</h2>
+            <p className="text-gray-600">Ready to elevate your content? Get in touch to discuss your project.</p>
+            <div className="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+          </div>
+          
+          <div className="bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8">
+            <div className="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Contact Information</h3>
+                <div className="space-y-4">
+                  <div className="flex items-center space-x-3">
+                    <Mail className="w-5 h-5 text-blue-600" />
+                    <span className="text-gray-700">sarah.johnson@email.com</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Twitter className="w-5 h-5 text-blue-600" />
+                    <span className="text-gray-700">@sarahwrites</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Linkedin className="w-5 h-5 text-blue-600" />
+                    <span className="text-gray-700">linkedin.com/in/sarahjohnson</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="bg-white p-6 rounded-xl">
+                <h3 className="text-lg font-semibold text-gray-900 mb-4">Send a Message</h3>
+                <form className="space-y-4">
+                  <input 
+                    type="text" 
+                    placeholder="Your Name" 
+                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                  <input 
+                    type="email" 
+                    placeholder="Your Email" 
+                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                  <textarea 
+                    placeholder="Your Message" 
+                    rows="4" 
+                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  ></textarea>
+                  <button 
+                    type="submit"
+                    className="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg font-medium transition-colors"
+                  >
+                    Send Message
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-8">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-gray-400">© 2026 Sarah Johnson. All rights reserved.</p>
+          <p className="text-gray-500 text-sm mt-2">Professional Content Writer | Portfolio Template</p>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default App;
